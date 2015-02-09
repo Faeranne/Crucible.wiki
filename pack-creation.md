@@ -8,7 +8,7 @@ pack.json
             //Required:
             "modid": "Example Mod",
             "name": "example",
-            "file": "AetherCraft.jar",
+            "file": "example.jar",
             //Optional:
             "description": "An example mod you can include!",
             "version": "1.7.10-1.4.5.68",
